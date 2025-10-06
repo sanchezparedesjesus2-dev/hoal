@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulario Pastel</title>
+  <!-- Enlace al archivo CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <nav class="nav card">
+      <div class="h2">Mi UI Pastel</div>
+      <div style="margin-left:auto" class="row">
+        <button class="btn btn-ghost">Iniciar</button>
+        <button class="btn btn-primary">Guardar</button>
+         <button class="btn btn-primary">Guardar</button>
+          <button class="btn btn-primary">Guardar</button>
+      </div>
+    </nav>
+
+    <div class="divider"></div>
+
+    <div class="card">
+      <div class="h1">Formulario de Contacto</div>
+      <p class="p-muted">Completa la información y envíala 😊</p>
+      
+      <form action="#" method="post" class="stack" style="margin-top:1rem;">
+        <!-- Nombre -->
+        <div class="form-col">
+          <label for="nombre" class="small">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" class="input" placeholder="Escribe tu nombre" required>
+        </div>
+
+        <!-- Correo -->
+        <div class="form-col">
+          <label for="correo" class="small">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" class="input" placeholder="tú@correo.com" required>
+        </div>
+
+        <!-- Teléfono -->
+        <div class="form-col">
+          <label for="telefono" class="small">Teléfono (opcional)</label>
+          <input type="tel" id="telefono" name="telefono" class="input" placeholder="+52 1 55 1234 5678">
+        </div>
+
+        <!-- Selección -->
+        <div class="form-col">
+          <label for="asunto" class="small">Asunto</label>
+          <select id="asunto" name="asunto" class="input">
+            <option value="">-- Selecciona --</option>
+            <option value="info">Solicitar información</option>
+            <option value="soporte">Soporte</option>
+            <option value="otro">Otro</option>
+          </select>
+        </div>
+
+        <!-- Mensaje -->
+        <div class="form-col">
+          <label for="mensaje" class="small">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" class="input" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+        </div>
+
+        <!-- Consentimiento -->
+        <div class="row" style="align-items:center;">
+          <input type="checkbox" id="consent" name="consent" />
+          <label for="consent" class="small">Acepto que mis datos sean usados para responder mi consulta</label>
+        </div>
+
+        <!-- Botones -->
+        <div class="row" style="margin-top:1rem;">
+          <button type="submit" class="btn btn-primary">Enviar</button>
+          <button type="reset" class="btn btn-ghost">Limpiar</button>
+          <!--SUSAR ESE BOTON TA CHIDIDO-->
+           <button class="btn btn-primary">Guardar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
